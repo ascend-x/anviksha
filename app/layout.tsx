@@ -11,23 +11,7 @@ export const metadata: Metadata = {
   title: "ANVIKSHA - Consent-Centric Media Safety System",
   description: "A prototype demonstrating how non-consensual media sharing is handled in real time",
   generator: "ANVIKSHA",
-  icons: {
-    icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-    ],
-    apple: "/apple-icon.png",
-  },
+
 }
 
 export default function RootLayout({
