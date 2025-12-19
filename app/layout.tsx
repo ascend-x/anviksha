@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "ANVIKSHA - Consent-Centric Media Safety System",
   description: "A prototype demonstrating how non-consensual media sharing is handled in real time",
-  generator: "v0.app",
+  generator: "ANVIKSHA",
   icons: {
     icon: [
       {
